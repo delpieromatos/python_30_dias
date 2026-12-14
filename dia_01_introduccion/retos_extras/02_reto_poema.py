@@ -1,0 +1,24 @@
+# Poema usando varias líneas dentro de print
+"""
+Enunciado:
+Imprimir un poema o texto en varias líneas conservando sus saltos de línea automáticos mediante el uso de triples comillas.
+
+"""
+print()
+print("""Rima LIII – Gustavo Adolfo Bécquer
+
+Volverán las oscuras golondrinas
+en tu balcón sus nidos a colgar,
+y otra vez con el ala a sus cristales
+jugando llamarán.
+
+Pero aquellas que el vuelo refrenaban
+tu hermosura y mi dicha al contemplar,
+aquellas que aprendieron nuestros nombres,
+¡esas... no volverán!
+
+Volverán las tupidas madreselvas
+de tu jardín las tapias a escalar,
+y otra vez a la tarde, aún más hermosas,
+sus flores se abrirán. 🌹""")
+print()
