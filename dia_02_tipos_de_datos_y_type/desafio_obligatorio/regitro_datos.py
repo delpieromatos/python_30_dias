@@ -1,6 +1,9 @@
 """
 Enunciado:
-Elige una entidad o temática de tu preferencia (por ejemplo: un videojuego, una mascota, un libro, un vehículo, un personaje o un producto). Declara al menos 4 variables que representen sus propiedades usando los 4 tipos primitivos (int, float, str, bool). Imprime un reporte o ficha limpia donde cada campo muestre su valor junto al tipo de dato obtenido mediante type().
+Elige una entidad o temática de tu preferencia (por ejemplo: un videojuego, una mascota, 
+un libro, un vehículo, un personaje o un producto). Declara al menos 4 variables que 
+representen sus propiedades usando los 4 tipos primitivos (int, float, str, bool). 
+Imprime un reporte o ficha limpia donde cada campo muestre su valor junto al tipo de dato obtenido mediante type().
 """
 
 # Registro de datos de un gato
@@ -8,7 +11,6 @@ nombre = "Pelusa"
 edad = 3
 estatura = 23.5
 es_naranja = True
-
 
 # Generación de reporte impreso
 print("========================================")
