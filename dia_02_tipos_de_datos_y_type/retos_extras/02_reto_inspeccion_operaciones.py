@@ -1,6 +1,8 @@
 """
 Enunciado:
-Crea libremente al menos 3 expresiones o cálculos combinando distintos tipos primitivos (por ejemplo: sumar un int con un float, multiplicar un str por un int, o realizar una comparación). Guarda los resultados en variables e imprime cada resultado junto a su clase detectada por type().
+Crea libremente al menos 3 expresiones o cálculos combinando distintos tipos primitivos 
+(por ejemplo: sumar un int con un float, multiplicar un str por un int, o realizar una comparación). 
+Guarda los resultados en variables e imprime cada resultado junto a su clase detectada por type().
 """
 
 # 1. Operación mixta entre entero y flotante
