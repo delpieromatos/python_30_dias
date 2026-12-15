@@ -1,6 +1,9 @@
 """
 Enunciado:
-Crea una sola variable con un nombre genérico (ej. `mi_variable`, `dato`, `contenedor`). Asígnale sucesivamente valores correspondientes a los 4 tipos primitivos (int, float, str, bool). En cada paso de la reasignación, imprime su valor actual y demuestra con type() cómo Python adapta dinámicamente el tipo de la variable en tiempo de ejecución.
+Crea una sola variable con un nombre genérico (ej. `mi_variable`, `dato`, `contenedor`). 
+Asígnale sucesivamente valores correspondientes a los 4 tipos primitivos (int, float, str, bool). 
+En cada paso de la reasignación, imprime su valor actual y demuestra con type() cómo Python 
+adapta dinámicamente el tipo de la variable en tiempo de ejecución.
 """
 
 # Creación de una variable mutable
