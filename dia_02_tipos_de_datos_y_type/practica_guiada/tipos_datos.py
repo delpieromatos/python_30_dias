@@ -5,7 +5,8 @@
 
 """
 Objetivo:
-Crear una variable para cada uno de los 4 tipos de datos primitivos(int, float, str, bool) y mostrar por pantalla tanto su valor como su tipo de dato exacto usando la función type().
+Crear una variable para cada uno de los 4 tipos de datos primitivos(int, float, str, bool) 
+y mostrar por pantalla tanto su valor como su tipo de dato exacto usando la función type().
 """
 
 # 1. Definición de variables de los 4 tipos de datos primitivos
@@ -13,7 +14,6 @@ edad = 22              # Número entero (int)
 estatura = 1.75        # Número decimal (float)
 nombre = "Piero"       # Cadena de texto (str)
 es_adulto = True       # Valor lógico / booleano (bool)
-
 
 # 2. Impresión de resultados usando f-strings y type()
 print("---DIAGNÓSTICO DE TIPOS PRIMITIVOS")
